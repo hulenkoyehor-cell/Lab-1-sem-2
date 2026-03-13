@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота — Гуленко Єгор</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <aside>
+        <nav>
+            <div class="logo">
+                <img src="imege/Gemini_Generated_Image_h45dlah45dlah45d.png" alt="фото">
+                <div>Гуленко Єгор<br>Група 211</div>
+                <div class="author-popup">
+                    <b>Гуленко Єгор</b><br>
+                    Група 211<br>
+                    Практична робота
+                </div>
+            </div>
+
+            <a href="#task1">Допомога школяреві</a>
+            <a href="#task2">Допомога фінансисту</a>
+            <a href="#task3">Допомога редактору</a>
+        </nav>
+    </aside>
+
+    <main>
+
+        <h1>Практична робота</h1>
+        <p>Гуленко Єгор, Група 211</p>
+
+        <div class="task" id="task1">
+            <h2>Завдання 1. Допомога школяреві</h2>
+            <div class="condition">
+                Перевірити введене натуральне число на подільність на 2, 3, 5, 9, 10.
+                Вивести пояснення ознак подільності.
+            </div>
+            <div class="hint">Введіть натуральне число і натисніть кнопку.</div>
+            <label for="num">Число:</label>
+            <input type="number" id="num" min="1" placeholder="наприклад 360">
+            <br>
+            <button id="btn1">Перевірити</button>
+            <div class="result" id="res1"></div>
+        </div>
+
+        <div class="task" id="task2">
+            <h2>Завдання 2. Допомога фінансисту</h2>
+            <div class="condition">
+                Вводиться ціна товару без ПДВ. Обчислити ціну з ПДВ 20%.
+            </div>
+            <div class="hint">Введіть ціну в гривнях (можна з копійками через крапку або кому).</div>
+            <label for="price">Ціна без ПДВ (грн):</label>
+            <input type="text" id="price" placeholder="наприклад 1250.00">
+            <br>
+            <button id="btn2">Розрахувати</button>
+            <div class="result" id="res2"></div>
+        </div>
+
+        <div class="task" id="task3">
+            <h2>Завдання 3. Допомога редактору</h2>
+            <div class="condition">
+                Обчислити кількість слів у введеному тексті.
+            </div>
+            <div class="hint">Введіть або вставте текст у поле нижче.</div>
+            <label for="textInput">Текст:</label>
+            <br>
+            <textarea id="textInput" placeholder="введіть текст тут"></textarea>
+            <br>
+            <button id="btn3">Аналізувати</button>
+            <div class="result" id="res3"></div>
+        </div>
+
+    </main>
+
+    <script src="dilimnist.js"></script>
+    <script src="pdv.js"></script>
+    <script src="analiz_tekstu.js"></script>
+
+</body>
+
+</html>

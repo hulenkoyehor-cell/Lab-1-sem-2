@@ -1,0 +1,223 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin: 0;
+    background: #eef1f7;
+    color: #222;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 210px;
+    height: 100%;
+    background: linear-gradient(180deg, #1a2942 0%, #2c3e50 100%);
+    padding: 10px 0;
+    overflow-y: auto;
+}
+
+nav a {
+    display: block;
+    padding: 10px 16px;
+    text-decoration: none;
+    color: #b0c4d8;
+    border-left: 3px solid transparent;
+    font-size: 13px;
+}
+
+nav a:hover {
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    border-left-color: #3498db;
+}
+
+.logo {
+    position: relative;
+    cursor: pointer;
+    text-align: center;
+    padding: 18px 10px 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 10px;
+    color: #ddd;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border: 3px solid #3498db;
+    display: block;
+    margin: 0 auto 10px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+
+.author-popup {
+    display: none;
+    position: absolute;
+    left: 218px;
+    top: 0;
+    width: 185px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 14px;
+    z-index: 10;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.15);
+    color: #222;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.author-popup img {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    border: 2px solid #3498db;
+    display: block;
+    margin: 0 auto 8px;
+}
+
+.logo:hover .author-popup {
+    display: block;
+}
+
+main {
+    margin-left: 210px;
+    padding: 26px 32px;
+}
+
+h1 {
+    font-size: 20px;
+    margin-bottom: 4px;
+    color: #1a2942;
+}
+
+.subtitle {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 26px;
+}
+
+.task {
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #dde2ea;
+    padding: 20px;
+    margin-bottom: 22px;
+}
+
+
+#task1 { border-top: 4px solid #3498db; }
+#task2 { border-top: 4px solid #27ae60; }
+#task3 { border-top: 4px solid #e67e22; }
+
+.task h2 {
+    font-size: 15px;
+    margin-bottom: 12px;
+    color: #1a2942;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+#task1 h2 { color: #2176ae; }
+#task2 h2 { color: #1e8449; }
+#task3 h2 { color: #c0641a; }
+
+.condition {
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    border-radius: 0 4px 4px 0;
+    color: #333;
+}
+
+#task1 .condition { background: #eaf4fb; border-left: 3px solid #3498db; }
+#task2 .condition { background: #eafaf1; border-left: 3px solid #27ae60; }
+#task3 .condition { background: #fef5ec; border-left: 3px solid #e67e22; }
+
+.hint {
+    color: #888;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    border: 1px solid #bbb;
+    border-radius: 4px;
+    padding: 6px 10px;
+    font-size: 13px;
+    width: 260px;
+    outline: none;
+    background: #fafafa;
+}
+
+input:focus,
+textarea:focus {
+    background: #fff;
+}
+
+#task1 input:focus { border-color: #3498db; }
+#task2 input:focus { border-color: #27ae60; }
+#task3 textarea:focus { border-color: #e67e22; }
+
+textarea {
+    width: 420px;
+    height: 100px;
+    resize: vertical;
+}
+
+button {
+    margin-top: 10px;
+    padding: 7px 22px;
+    font-size: 13px;
+    cursor: pointer;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+#task1 button { background: #3498db; }
+#task1 button:hover { background: #2176ae; }
+
+#task2 button { background: #27ae60; }
+#task2 button:hover { background: #1e8449; }
+
+#task3 button { background: #e67e22; }
+#task3 button:hover { background: #c0641a; }
+
+.result {
+    display: none;
+    margin-top: 14px;
+    padding: 12px 16px;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+    line-height: 2;
+}
+
+#task1 .result { background: #eaf4fb; border-left: 3px solid #3498db; }
+#task2 .result { background: #eafaf1; border-left: 3px solid #27ae60; }
+#task3 .result { background: #fef5ec; border-left: 3px solid #e67e22; }
+
+.result p {
+    margin: 0;
+}
+
+.error {
+    color: #c0392b;
+}
